@@ -1,0 +1,10 @@
+{
+    "author": ["jaffar21"],
+    "description": "An advanced Geoguessr game played entirely within Discord embeds.",
+    "short": "Geoguessr for Discord",
+    "name": "Geoguessr",
+    "install_msg": "Geoguessr cog installed. Use `[p]geo setkey` to configure your Google Maps API key, then `[p]geo start` to play!",
+    "tags": ["game", "geoguessr", "maps", "fun"],
+    "min_bot_version": "3.4.0",
+    "requirements": ["aiohttp"]
+}
